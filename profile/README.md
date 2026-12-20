@@ -9,6 +9,17 @@ own career pages — on your own machine, for people starting out.
 
 [**careerkernel.io**](https://careerkernel.io/?utm_source=github&utm_campaign=org_profile) · [Get it](https://careerkernel.io/?utm_source=github&utm_campaign=org_profile) · Windows
 
+<br>
+
+# 400,000+ roles
+
+### from 2,700+ employer career pages
+
+**Read straight from the source — Greenhouse, Lever, Ashby, Workday, SmartRecruiters —
+never from an aggregator, never submitted by a recruiter, never paid for.**
+
+The repositories below carry a two-week sample. The rest is in the app.
+
 </div>
 
 ---
@@ -49,13 +60,13 @@ the queue. The full catalogue is in the app.
 
 | Repository | What it covers |
 |---|---|
-| **Summer-2027-Internships** | Internships, every field, sorted into categories |
-| **2027-New-Grad-Jobs** | Graduate and entry-level roles, every field |
-| **2027-AI-ML-Jobs** | AI and machine learning, including forward-deployed roles |
-| **2027-Software-Engineering-Jobs** | Software engineering |
-| **2027-Cybersecurity-Jobs** | Cybersecurity |
-| **2027-Data-Science-Jobs** | Data science and analytics |
-| **2027-H1B-Sponsorship-Jobs** | Roles at employers with USCIS H-1B approval history |
+| **[Summer-2027-Internships](https://github.com/Careerkernel-io/Summer-2027-Internships)** | Internships, every field, sorted into categories |
+| **[2027-New-Grad-Jobs](https://github.com/Careerkernel-io/2027-New-Grad-Jobs)** | Graduate and entry-level roles, every field |
+| **[2027-AI-ML-Jobs](https://github.com/Careerkernel-io/2027-AI-ML-Jobs)** | AI and machine learning, including forward-deployed roles |
+| **[2027-Software-Engineering-Jobs](https://github.com/Careerkernel-io/2027-Software-Engineering-Jobs)** | Software engineering |
+| **[2027-Cybersecurity-Jobs](https://github.com/Careerkernel-io/2027-Cybersecurity-Jobs)** | Cybersecurity |
+| **[2027-Data-Science-Jobs](https://github.com/Careerkernel-io/2027-Data-Science-Jobs)** | Data science and analytics |
+| **[2027-H1B-Sponsorship-Jobs](https://github.com/Careerkernel-io/2027-H1B-Sponsorship-Jobs)** | Roles at employers with USCIS H-1B approval history |
 
 Every row links to the employer's own posting. No redirects, no tracking links, no
 "apply through us".
