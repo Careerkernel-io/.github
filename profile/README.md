@@ -2,10 +2,8 @@
 
 <img src="assets/banner.png" alt="CareerKernel" width="100%">
 
-### A job board with nothing sold on it
-
-Internships, new grad and part-time roles, read straight from employers'
-own career pages — on your own machine, for people starting out.
+Internships, new grad and part-time roles, for people starting out.
+On your own machine.
 
 [**careerkernel.io**](https://careerkernel.io/?utm_source=github&utm_campaign=org_profile) · [Get it](https://careerkernel.io/?utm_source=github&utm_campaign=org_profile) · Windows
 
@@ -93,11 +91,11 @@ turning into a subscription.
 ---
 
 <div align="center">
-<sub>
 
-Listings are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ·
-Company names and logos belong to their owners and appear only to identify who is
-hiring · No employer has paid to be listed or endorsed these lists
+Listings are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-</sub>
+Company names and logos belong to their owners and appear only to identify who is hiring.
+
+No employer has paid to be listed, ranked higher, or endorsed these lists.
+
 </div>
