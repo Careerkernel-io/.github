@@ -56,18 +56,19 @@ Each repository carries a **sample** — the roles posted in the last two weeks 
 month for the field lists), rebuilt every evening. They are a window onto the queue, not
 the queue. The full catalogue is in the app.
 
-| Repository | What it covers |
-|---|---|
-| **[Summer-2027-Internships](https://github.com/Careerkernel-io/Summer-2027-Internships)** | Internships, every field, sorted into categories |
-| **[2027-New-Grad-Jobs](https://github.com/Careerkernel-io/2027-New-Grad-Jobs)** | Graduate and entry-level roles, every field |
-| **[2027-AI-ML-Jobs](https://github.com/Careerkernel-io/2027-AI-ML-Jobs)** | AI and machine learning, including forward-deployed roles |
-| **[2027-Software-Engineering-Jobs](https://github.com/Careerkernel-io/2027-Software-Engineering-Jobs)** | Software engineering |
-| **[2027-Cybersecurity-Jobs](https://github.com/Careerkernel-io/2027-Cybersecurity-Jobs)** | Cybersecurity |
-| **[2027-Data-Science-Jobs](https://github.com/Careerkernel-io/2027-Data-Science-Jobs)** | Data science and analytics |
-| **[2027-H1B-Sponsorship-Jobs](https://github.com/Careerkernel-io/2027-H1B-Sponsorship-Jobs)** | Roles at employers with USCIS H-1B approval history |
+| Repository | What it covers | |
+|---|---|---|
+| **[Summer-2027-Internships](https://github.com/Careerkernel-io/Summer-2027-Internships)** | Internships, every field, sorted into categories | **Open** |
+| **2027-New-Grad-Jobs** | Graduate and entry-level roles, every field | Opening soon |
+| **2027-AI-ML-Jobs** | AI and machine learning, including forward-deployed roles | Opening soon |
+| **2027-Software-Engineering-Jobs** | Software engineering | Opening soon |
+| **2027-Cybersecurity-Jobs** | Cybersecurity | Opening soon |
+| **2027-Data-Science-Jobs** | Data science and analytics | Opening soon |
+| **2027-H1B-Sponsorship-Jobs** | Roles at employers with USCIS H-1B approval history | Opening soon |
 
-Every row links to the employer's own posting. No redirects, no tracking links, no
-"apply through us".
+The lists marked *opening soon* are built and rebuilding nightly already; they are
+released one at a time. Every row in every list links to the employer's own posting.
+No redirects, no tracking links, no "apply through us".
 
 **On the H-1B list specifically:** those numbers come from the USCIS H-1B Employer Data
 Hub and describe an employer's filing history, fiscal years 2019 to 2023. They are not a
