@@ -59,7 +59,7 @@ the queue. The full catalogue is in the app.
 | Repository | What it covers | |
 |---|---|---|
 | **[Summer-2027-Internships](https://github.com/Careerkernel-io/Summer-2027-Internships)** | Internships, every field, sorted into categories | **Open** |
-| **2027-New-Grad-Jobs** | Graduate and entry-level roles, every field | Opening soon |
+| **[2027-New-Grad-Jobs](https://github.com/Careerkernel-io/2027-New-Grad-Jobs)** | Graduate and entry-level roles, every field | **Open** |
 | **2027-AI-ML-Jobs** | AI and machine learning, including forward-deployed roles | Opening soon |
 | **2027-Software-Engineering-Jobs** | Software engineering | Opening soon |
 | **2027-Cybersecurity-Jobs** | Cybersecurity | Opening soon |
